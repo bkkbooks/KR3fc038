@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/100
+seq: 100
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 儀不具次矩分之句股徑隅面各一圜半徑為句次矩分為股次引數為𢎺與本弧外內矩分之句股𢎺三三相應詳上篇第十二圖方直儀所不必具而可知者加一於四而五是故參其體兩其用用也者旁行而觀之也旁行以用於經限則經弧矩分為句緯限次內矩分為之股經弧內矩分為句緯弧次內矩分為之徑隅
+  hash: sha256:4319ac25ad3bf094ecc3547ec01955e4972860fdd93d6d9cd1819b58d02d60e2
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:3bfb7eb1cc7e425636e5e9f13c8fafa90fa8d36d923b0410a3600414b5d8398a

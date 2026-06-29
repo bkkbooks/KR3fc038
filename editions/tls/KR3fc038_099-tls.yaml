@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/99
+seq: 99
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:9825cefec804003d02a6ecc41d56da65a14246ce2328300c582a442d010a10f9

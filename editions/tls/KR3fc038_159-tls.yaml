@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/159
+seq: 159
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以較限與對本觚之距兩矢較爲句左距側視之規截小規之徑成大小矢爲之徑隅
+  hash: sha256:db117f3d81c961216becccb95e5175a5060acaa1a3b44b8f08329c6df9779514
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:51b012729e5a2ad636d4ea6293bb0f3937a59c516524b88dd7145038185e90fb

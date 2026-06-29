@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/54
+seq: 54
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 矢與圜半徑成方冪半之分弧內矩分之方也凡大小矢相椉必與內矩分自椉等矢爲句內矩分爲股又以內矩分爲句大矢爲股其句股同限矢自椉內矩分自椉倂之必與矢椉圜徑等是爲分弧內矩分倍之所自椉方冪矢爲句內矩分爲股分弧內矩分倍之爲𢎺則分弧內矩分自椉必得其四之一凡方面倍冪必四倍矢椉圜半徑卽矢椉圜徑之半故半之與分弧內矩分自椉等合前第四第五第六三術及第六第七第十八十九四圖觀之其理數可以互明減次矩分於次引數其較爲分弧之矩分若減矩分於徑引數則其較爲次半弧背之分弧矩
+  hash: sha256:23ca29c2c8a1d4b26f2ff8a6d49c93a072423d5bb683321a20158fc1980e8d51
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:92fb2881dcbf1d9e1e4de058e63b3cafb9b64c35cdff59de72013455b3acc20c

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/153
+seq: 153
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股第四十七術吳曰此垂弧法及作垂弧於次形法三觚皆句於句股自內截之分一觚及其對距為二成圜度之句股𢎺者二三觚一倨於句股或自內截之分倨於句股之一觚及其對距為二或自外截之而倨於句股之觚有外弧亦皆成圜度之句股𢎺者二若兩觚倨於句股或三觚並倨用前變率大小倨句之體更別成一三觚然後或截其內或截其外既得圜度之句股𢎺隨其體勢無不與次緯儀相應按中篇諸術求之凡內矩分為半弧𢎺其弧背渾圜大規也半弧𢎺不滿
+  hash: sha256:e3e6d15047729a5b2c4ee86c0ee582b7ea21ccbca16538879d053dc9e5ccc36e
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:f3c57180d55ce2ab9e82f7762c09abe412352212e66a853a787da5ca2284054d

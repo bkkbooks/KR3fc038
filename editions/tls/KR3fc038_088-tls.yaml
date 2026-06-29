@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/88
+seq: 88
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又術凡三角之容圜半徑截三邊爲六而相等者各二成角旁相等之邊以爲股皆以容圜之半徑爲之句三邊相併半之爲半和三邊各與半和相減而得三較角所對邊之較卽邊所對角兩旁相等之邊也先知三邊求其角以三較連椉連椉者兩較相等得數餘一較又椉之半和除之開方得容圜半徑以八綫表半徑全數與容圜半徑相椉角所對邊之較除之得半角之正切倍之得角若三較連椉又椉以半和則開方得三角形積半和除之得容圜半徑三角形積者容圜半徑與半和相椉之冪也此求角求積及容圜三術交通皆不論
+  hash: sha256:eae0ea744da37549b1072ba0c9ec246e8e7dfb68b531cb55074d1a31b9b4220f
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:e3e501baf0264c6d7326a90faad678b1098c5d1e13f39d9e1c7bd6342ab28b20

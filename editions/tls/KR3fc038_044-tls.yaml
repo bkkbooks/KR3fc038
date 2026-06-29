@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/44
+seq: 44
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 限之大小句股故能以小知大迭更互求無所不通高深廣遠一理皆句股比例之一端附論之
+  hash: sha256:5296ee72f6f298539c3f81da689c26ac3b8e1b9ef6d8f744639fdc081851685e
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:40005752b52d208c5d3c47f092a2be9619d51f2bb6c17ba5471bc3afa9efc17d

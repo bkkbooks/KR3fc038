@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/94
+seq: 94
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 渾圜中其圜而規之二規之交循圜半周而得再交如赤道爲一規黃道爲一規赤道卽周髀之中衡黃道自南而北交於春分自北而南交於秋分二分相距半天周距交四分圜周之一規之翕闢之節也如分至相距四分天周之一更爲一規過二至二極爲玉衡之中維吳曰今名二極二至交赤道距北極黃道距北極璿璣吳曰今名黃道極皆四分天周之一北極璿璣距正北極與黃道距赤道相等
+  hash: sha256:ccf90f3c3acf97f61c350a0bb2f412f822fb98546e52087a86da5570b8ebf99f
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:610016379a5c8adc91a8528274a75edb0ce7e4a66842ad84e724c56e78b8f512

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/21
+seq: 21
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股第四術有半弧𢎺又名內矩分有矢求其圜徑半弧𢎺自椉矢除之加矢爲圜徑如半弧𢎺八丈矢二丈半弧𢎺自椉得六十四丈爲實矢二丈爲法除之得三十二丈是爲大矢加矢二丈共三十四丈爲圜徑句股第五術有矢有圜徑求半弧𢎺以矢爲股𢎺較於圜徑減矢餘爲股𢎺和和較相椉開方得句句卽半弧𢎺倍之爲全𢎺
+  hash: sha256:b9060e15c9318cffb09a9a5befb8ffa86e60378bf15b446a7801409b0c2b23ed
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:750d1c7ba5443e4aa2f953ad0732025f1e0867c680110ba4e6084ebefdc35933

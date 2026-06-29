@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/86
+seq: 86
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 不可為半較限內矩分於弧𢎺內更作一規易兩𢎺之半和半較為半和限半較限矩分而兩距之和較與兩𢎺之半和半較相應者即與半和限半較限之矩分相應矣吳曰三角形任以兩邊為𢎺餘一邊或為兩句之和鋭角形之邊或對鈍角之邊或為兩句之較鈍角旁之邊截之成句股二兩𢎺之和較相乘得長方冪同於兩句之和較相乘所得長方冪也以兩句之和除之得兩句之較若較除之則得和以是為三邊求角之率分三角形為兩句股然後用句股求角法以八線表之半徑全數與句相乘𢎺除之得句𢎺所交之角餘𢎺此術為平三角法邊角互求之一記中所不載者
+  hash: sha256:c2e02209b8ef775ffb187ff03399ff8a6bef5959e79d5971fe48c05b28c27e4d
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:23c7a5da40b5bbdc13d6f167d0698e88b034b75f4df7f52f0fe3c222ef804d22

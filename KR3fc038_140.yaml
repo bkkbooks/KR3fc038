@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/140
+seq: 140
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三觚非弧矢術之正以句股弧矢御之渾圜之規限正視之中繩側視之隨其高下而羡惟平視之中規胥以平寫之循規限之端竟半周得圜徑衡截圜徑齊規限之末抵外周得規限所為半弧𢎺弧與𢎺易正側之勢以為平於是命外周之限分為其規限
+  hash: sha256:da298ef700faee5581593e4c27b9661ba789d8764d909e8e9ed1003103d2754b
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:9bc8ed266e7aa00f0a589d3e18859f9092b43f19c264ce7f8b281e4d16b0c8b0

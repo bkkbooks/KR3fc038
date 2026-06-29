@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/147
+seq: 147
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 若三觚各以為渾圜之一極距觚四分圜周之一規之三規之交成三觚三距則觚同其距之規限距同其觚之規限
+  hash: sha256:1e1763b9b0223d80ae48dc88829c0eb41b975f2406923c737759ae019041d843
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:331adba0a5bb8d260bd427ead21bf2d6e92bfca84e1de882075ceccb5ddf346a

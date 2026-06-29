@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/48
+seq: 48
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股第十術立成三句股互求內矩分求次內矩分及求大小矢已見前第六術內矩分減圜半徑得次弧背之矢以加圜半徑得次弧背之大矢小矢大矢相乘開方得次內矩分若先有次內矩分減圜半徑則得矢以加圜半徑得大矢小矢大矢相乘開方得內矩分有次內矩分有內矩分求矩分以圜半徑乘內矩分次內矩分除之得矩分有內矩分有次內矩分求次矩分以圜半徑乘次內矩分內矩分除之得次矩分若積矩為實即圜半徑與徑隅相乘之數次內矩分除之得徑引數內矩分
+  hash: sha256:4f46f211d7ff3ad9a4fc2f3b2a4b512cb1c50a570b27121d24a68ba71ccd6d7b
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:f996ccebfb934831325819722c96c3f9c11b9d521223d8e0bb9dcb2c4446b968

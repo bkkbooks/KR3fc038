@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/92
+seq: 92
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股割圜記上終凡一千零七十七字
+  hash: sha256:6059f1a2a7aef1debea78e1da0fecf1d841c13ff75cd42b7aca4c25cb2f63580
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:0d29cb2cfd49fbdd6577229967a3812954b2481103a85ea56c6b3d8111c752b8

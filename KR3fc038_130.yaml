@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/130
+seq: 130
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 凡為儀十有五是謂一終得方數之句股徑隅三百弧矢術之正整之就敍矣句股第二十七術第十九術通用有句度有股度求𢎺度以句度徑引數乘股度徑引數圜半徑除之得𢎺度徑引數句股第二十八術第二十五術通用有句度有𢎺度求股度以𢎺度次內矩分乘句度徑引數徑隅除之得股度次內矩分句股第二十九術第二十三術通用有股度有𢎺度求句度以股度徑引數乘𢎺度次內
+  hash: sha256:1286e7aded599d4f3bd72a2dd5b6bc2a7f47e042183f87bcf464b582569fd353
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:74ad9293d7434fa54ccc399a58889364b5525223e772c3f7f6695dfa0accc688

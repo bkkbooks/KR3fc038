@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股𢎺三矩凡直畫有分數刻識者謂之矩方之各自乘得方冪合句與股二方適如𢎺之大方周髀算經云數之法出於圜方圜出於方方出於矩矩出於九九八十一故折矩取十有二折之以為句廣三股修四徑隅五又云兩矩共長二十有五是謂積矩積矩者句實九股實十六𢎺實二十五變方為長觀之合句實股實為一矩𢎺實為一矩其長相等句股𢎺之率不在三四五適得整數而在句自乘方股自乘方合之為𢎺自乘方凡句股𢎺所為方冪並以率率之
+  hash: sha256:9ab8ff22d9d01b41f3abb965544f327c7519026887902ae3d5a6400bc21044c4
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:a16651707bffdeab94a41e62db53c56e55b7d888f20c02a34d8dfb4ccb004725

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弧矢之內成相等之句股二半弧𢎺為句減矢於圜半徑餘為股緪句股之兩端曰徑隅亦謂之𢎺句股之𢎺適圜半徑也凡直畫交於圜之中心外抵圜周者皆成圜徑自中心至周為圜半徑兩直畫之交截圜周必外成弧矢形內成三觚形其矢引長之交於圜之中心截三觚形成相等之兩句股外用半弧背內用一句股授時歷草云因弧矢生句股形以半弧𢎺為句矢減半徑之餘為股半徑則常為𢎺
+  hash: sha256:58d2cf028f1e834d8bdb7181b1fef5d1ef5159cf32a9e42875b89106915923f9
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:1a4babed35740014647210628b30dee3d657c7bf1af11a0222e99a501558bc00

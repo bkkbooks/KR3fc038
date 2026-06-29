@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 古割圜法書闕失傳授時歷草有弧矢割圜圖主於共半弧背之句股小大互求實足以盡割圜之理凡小大可互求者未有非共半弧背者也近人殫精此學如梅定九薛儀甫諸家兼通西洋之説有八綫表平三角弧三角等法雖列立名目於古之句股弧矢不異惜譯書時欲張其説凡一語可該必衍爲千百言多其端緒使觀之者目眩而莫測其涯涘又諱言立法之本出於句股弧矢轉謂句股不能御三角三角能御句股以梅氏考論之詳於平三角擧要論三角形用正𢎺爲比例之理凡爲圖者十而不能知其
+  hash: sha256:54964683ec4f50a40d617858e215b11e22a16aca4e4c094ddc3867bebefe7521
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:66aabc0210c66caf4f0d43eb49f896206fa48b72039dd227bdf62203c7e6341a

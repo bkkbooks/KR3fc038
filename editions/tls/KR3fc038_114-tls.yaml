@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/114
+seq: 114
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 規限句股徑隅其外內矩分平行相應得同度之方數句股徑隅各三儀不具次矩分之句股徑隅面各一加一於三而四旁行觀之股限徑引數爲股則隅限徑引數爲之徑隅以用於句限句限次內矩分爲徑隅則隅限次內矩分爲之股以用於股限
+  hash: sha256:9ec132e1cf92c0b22c146565cb941707e3ade21ecb9c18ca6275826efdcf422c
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:cff14f093345dba06214a0078436889f0c2b03b799948df28a5cbbb02e5c5258

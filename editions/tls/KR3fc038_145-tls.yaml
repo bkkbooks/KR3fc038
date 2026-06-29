@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/145
+seq: 145
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四分圜周之一古推步法謂之象限周天分四象是爲一矩之規率之變也減兩距於圜半周用其餘弧爲兩距減對兩距之觚於圜半周用其外弧爲兩觚內矩分共用之半弧𢎺也餘一距及其對觚共用之觚與距也
+  hash: sha256:99fcdc08197d04b25c3588b8ed3c520b08533849060eaed6aac88ed2d4a65dc1
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:14d0d5e4f889d6c4c30b5871f486cbde9162e9f1f2c84e60647e563b3863cea8

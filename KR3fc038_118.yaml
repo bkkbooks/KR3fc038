@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/118
+seq: 118
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 凡句股十有八為互求之率四次經儀亦如之次緯儀翕闢之節經限也是故有經限互求之率次經儀翕闢之節緯限也有緯限互求之率
+  hash: sha256:5b873f5864981a41a4461d8067220d2e5bd46dcae27c652d48ff6dc3c8487425
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:9e8704cf7a16892bf7b15b31b58226a8a0d4376d3d4a89fa66ebc1665d79e8ce

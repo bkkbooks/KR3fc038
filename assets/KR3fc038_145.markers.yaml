@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR3fc038/bkk/v1/markers/145
+seq: 145
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fc038_tls_001-p74.s12.1}
+  - {type: line-break, offset: 0, content: '', id: KX_12_dup50, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg-start', offset: 14, content: '', id: KR3fc038_tls_001-p74.s12.2, seg_type: comm, member_ids: [KR3fc038_tls_001-p74.s12.2]}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR3fc038_tls_001-p74.s12.2}
+  - {type: line-break, offset: 17, content: '', id: KR3fc038_tls_145-bkklb1}
+  - {type: 'tls:seg-end', offset: 19, content: '', id: KR3fc038_tls_001-p74.s12.2_end, seg_type: comm}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR3fc038_tls_001-p74.s12.3}
+  - {type: substitution, offset: 20, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
+  - {type: 'tls:seg', offset: 24, content: '', id: KR3fc038_tls_001-p74.s13}
+  - {type: line-break, offset: 24, content: '', id: KX_13_dup48, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: substitution, offset: 40, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
+  - {type: 'tls:seg', offset: 45, content: '', id: KR3fc038_tls_001-p74.s14}
+  - {type: line-break, offset: 45, content: '', id: KX_14_dup48, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: substitution, offset: 57, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3592}}
+  - {type: 'tls:seg', offset: 66, content: '', id: KR3fc038_tls_001-p74.s15}
+  - {type: line-break, offset: 66, content: '', id: KX_15_dup46, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  back: []
+hash: sha256:fba5a34f1ea1922a9eee7b19773c20c9b198b5ff2369d6712e4ef0f784e4d088

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/98
+seq: 98
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二至之數授時歷草謂之黃道半弧背吳曰今爲黃道餘弧經緯之限界其外經緯之弧截其內是爲半弧背者四以句股御之半弧背之外內矩分平行相應得同限之句股𢎺各四古弧矢術之方直儀也
+  hash: sha256:328dca849fbdfb458478791311139d8d62f5c7679ebf38ee3d451414c8bf6af2
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:197c496bc9e990a795a1b9f35e528d504b30f50043340efed5dfba17872a4a4f

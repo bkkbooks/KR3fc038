@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/102
+seq: 102
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 表一表二表三皆經度本有之句股𢎺所謂參其體也表四表五平行相應之句股𢎺所謂兩其用也體與用可以按表互求旁行用於緯限則緯弧矩分爲句經限次內矩分爲之股緯弧內矩分爲句經弧次內矩分爲之徑隅旁行用於經弧則經限矩分爲句緯限徑引數爲之股經限內矩分爲句緯弧徑引數爲之徑隅
+  hash: sha256:aa116400fe59b113fe5afaf737a0b14bfbd13e354317627be35807405e90faea
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:31b2f6c46e705bc94dc9033ca3b932a24a84e30c0ad5d53e6daee7e98c523d16

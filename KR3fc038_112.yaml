@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/112
+seq: 112
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 至緯弧謂之次經儀儀各為半弧背者三成規限之句股徑隅吳曰今之正弧三角于是命半弧背之外內矩分曰方數句股徑隅規限句股徑隅也者古弧矢術也必以方數句股徑隅御之方數為典以方出圜立術之通義也次緯儀經弧為其句限緯限之次半弧背為其股限緯弧之次半弧背為其隅限
+  hash: sha256:06c370e3ff581a729a3e769f0c2778484cd1c2610c9179c0ed0101e21b824a9f
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:0a731b3f255fd9c683e78d4cc567ee129ff74a61858f4f7cbdbf958fc81a9d1f

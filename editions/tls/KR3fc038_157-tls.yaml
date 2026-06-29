@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/157
+seq: 157
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三觚之用兩距和較也所求之觚或所知之觚所知之兩距旁之其觚謂之本觚旁於本觚之右距以平寫之爲平視之規則左距爲側視之規截左距之末成小規而識左距於平兩距和限較限之矢較半之爲矢半較以爲句小規之半徑爲之徑隅
+  hash: sha256:368e75ce3a595a46a571fc2417b9def778a99837645d6ed907ecfea316f6df1d
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:5d012cd44760cd3665d6b868311c6d2ef33510d0583f371f00915bcf9e4efb68

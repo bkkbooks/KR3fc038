@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/34
+seq: 34
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 句股第八術有矩分求徑引數以矩分之規限減一矩之規二十四限餘爲次弧卽次半弧背半之爲次弧之分弧取其矩分加於所有之矩分得徑引數如垂綫值次矩分五十七分七強仍有奇零曰強其規限八爲次弧以次矩分除積矩得百七十三分二十萬算強一分爲百萬算其規限十六乃以次弧之半四取其矩分二十六分八弱微不足曰弱加於十六限之矩分得徑引數圜周六分之其弧𢎺適圜半徑是故周三徑一者六觚之周也圜周大於六觚之周爲六弧背與六弧𢎺之差
+  hash: sha256:b8aaae0518a58af6950ab5e4dd686906565d618b9b405e546d2ecb807029dfa7
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:decec849ca9b97e27443c55ed7171d02e8381bb470f66ce1c13c68ec33847406

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四觚所函知方形及四觚之函全圜則知句股及三觚之函半圜也
+  hash: sha256:477ab7055b346c60c3fb72f2105a3d6d29c5ae76081dd6224ccfb4102695f2e3
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:2d3545e83730851826554c0c540a966c25c31cb8b19f735ee3b662bbed592eeb

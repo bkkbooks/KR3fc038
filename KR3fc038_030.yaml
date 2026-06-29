@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 積矩函分萬如次矩分而一得過滿百之矩分凡規限半弧背也半弧𢎺以為句謂之內矩分其股謂之次內矩分規限倍之為半弧背曰倍弧規限之半曰分弧矩分以為句取次半弧背之分弧矩分加於句為之𢎺得徑引數準望之矩其分數止於百視垂線所值在規限十二以內得矩分若規限十二以外則得次矩分故以法通之而後矩分不窮於用其矢與內矩分及次弧背之矢與次內矩分用線橫截之視外畔方數即得惟徑引數次引數屬斜行不能截取故亦以法通之
+  hash: sha256:47548212b0e8b69315f04e535607aa6cd44a4caed27f454ec6dcd3fd2be00b16
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:229289c4e377cff650f79754cc5327aa3ea00de9a5e3cf62893c9955d96c2aa9

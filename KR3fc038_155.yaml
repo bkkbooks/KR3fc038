@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/155
+seq: 155
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 圜半徑者以矢為樞以半弧𢎺規之成渾圜之小規吳曰今名距等圈其周徑距大圈之周徑平行相等衡截正視側視之規移其度為平視側視之規亦截小規而與中圍之大規相應截小規之徑為大小矢則與中圍大規之徑為大小矢相應
+  hash: sha256:0250911b445e8ca5c64c4a90064e404d34d0f54ba94ce2303231d1f01bf148b4
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:53277a67fc6799cffe00238cdf67476ddb1348d661c5cb8b1566ca3760607078

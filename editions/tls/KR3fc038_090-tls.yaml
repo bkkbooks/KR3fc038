@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/90
+seq: 90
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 角之銳鈍頗爲便用
+  hash: sha256:0686e7006b853f18d09d438b1845d57b0029c8962a6a0895388b0ed50ffe2cae
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:0d767db8f6a2dfaf0f47f5d175fb373e64df140ba2148bd2fbc30f58dfd957c6

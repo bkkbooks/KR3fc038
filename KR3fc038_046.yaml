@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/46
+seq: 46
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弧之外內其句股𢎺平行觀之成同限之句股三句股𢎺內矩分次內矩分徑隅表一矩分圜半徑徑引數表二圜半徑次矩分次引數表三半弧背次半弧背共在一矩之規其句股𢎺平行相應令二為一故可以迭更互求凡句股𢎺三者平行則必同限圜半徑徑隅適得矩之百分不待求而得用之求他數且免乘除之煩
+  hash: sha256:4be1de303a917bb1ec8605ae5d9d51235ba6dc57d584772a1cea73f1edac21b7
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:f533ccef1a44d4b8adde5088ece54b6a794e8eeef45543d8dd46db4e5540c169

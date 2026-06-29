@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/128
+seq: 128
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 道交極圈角右方儀左方儀之外規度為其度是為句度𢎺度交處方直儀之經弧即黃赤距弧緯度為赤道餘弧緯弧為黃道餘弧斯記設諸儀於渾圜循環一遍極正弧三角法所未備亦補梅勿菴塹堵測量所未備雖不必盡用於正弧三角法之用八線比例無或遺矣
+  hash: sha256:6450a39a058ff3a4d73e00e2a775799a3f4e75908ce9fbe63d0c1ffc0bd91b09
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:54b5c642f423fc85d9fcda98a4b8f9915b7233e0091023c3cc955bf15fbe2e41

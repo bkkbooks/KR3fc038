@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc038/tls/v1/juan/126
+seq: 126
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 求之率旋而爲左次方儀之左儀則經度次半弧背爲其句度股度爲其股度外規度爲其𢎺度有句度次半弧背互求之率吳曰今之正弧三角法有三角三弧凡六事借黃赤道名之曰黃道弧者次緯儀之𢎺度也曰赤道弧者股度也曰黃赤距弧者亦名距緯弧句度也有直角其度適一象限是爲句度股度交處有黃赤交角其度卽黃赤大距方直儀之經度也是爲𢎺度股度交處有黃
+  hash: sha256:81c1124f55f7d43a37238d98e1de91bc980748d429ba4ff839f6f72c01f732e6
+metadata:
+  title: 勾股割圓記
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc038.xml
+hash: sha256:19563f2320e61e2fadc897b2820ad665b8031f2ce5f882dd198a0948925c0c0b
