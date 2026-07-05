@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 圜半徑者以矢為樞以半弧𢎺規之成渾圜之小規吳曰今名距等圈其周徑距大圈之周徑平行相等衡截正視側視之規移其度為平視側視之規亦截小規而與中圍之大規相應截小規之徑為大小矢則與中圍大規之徑為大小矢相應
-  hash: sha256:0250911b445e8ca5c64c4a90064e404d34d0f54ba94ce2303231d1f01bf148b4
+  text: 圜半徑者以矢爲樞以半弧𢎺規之成渾圜之小規吳曰今名距等圈其周徑距大圈之周徑平行相等衡截正視側視之規移其度爲平視側視之規亦截小規而與中圍之大規相應截小規之徑爲大小矢則與中圍大規之徑爲大小矢相應
+  hash: sha256:2181d1c43b8fe8b1bc8e8541fe7cc02b92d7adceecd0f0fdcfa0f8029893ba80
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:53277a67fc6799cffe00238cdf67476ddb1348d661c5cb8b1566ca3760607078
+hash: sha256:910195ec1999c00c83e6f06c53a78c417bd5b9532dd1104d2ddcfdd43cdfc8f8

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 規限句股徑隅其外內矩分平行相應得同度之方數句股徑隅各三儀不具次矩分之句股徑隅面各一加一於三而四旁行觀之股限徑引數為股則隅限徑引數為之徑隅以用於句限句限次內矩分為徑隅則隅限次內矩分為之股以用於股限
-  hash: sha256:8a0c46ace2387671ee3de48e7b191dca93039ae43ae250e83a63313d1ca49b73
+  text: 規限句股徑隅其外內矩分平行相應得同度之方數句股徑隅各三儀不具次矩分之句股徑隅面各一加一於三而四旁行觀之股限徑引數爲股則隅限徑引數爲之徑隅以用於句限句限次內矩分爲徑隅則隅限次內矩分爲之股以用於股限
+  hash: sha256:9ec132e1cf92c0b22c146565cb941707e3ade21ecb9c18ca6275826efdcf422c
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:ed62be334c1c9f33c04e1660379cd9ddaca0de3220b232c3f0af6c635303f200
+hash: sha256:cff14f093345dba06214a0078436889f0c2b03b799948df28a5cbbb02e5c5258

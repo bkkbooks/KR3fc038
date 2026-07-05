@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 若三觚各以為渾圜之一極距觚四分圜周之一規之三規之交成三觚三距則觚同其距之規限距同其觚之規限
-  hash: sha256:1e1763b9b0223d80ae48dc88829c0eb41b975f2406923c737759ae019041d843
+  text: 若三觚各以爲渾圜之一極距觚四分圜周之一規之三規之交成三觚三距則觚同其距之規限距同其觚之規限
+  hash: sha256:2fa3972fb88cd35c78ed79e06231147c199e163bcb031d1dbd2c756a64ca34ef
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:331adba0a5bb8d260bd427ead21bf2d6e92bfca84e1de882075ceccb5ddf346a
+hash: sha256:6698c0eb191ad8086da22aefa7956fe61880579a73716cef4b01e34a30285245
