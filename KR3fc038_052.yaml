@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 股三句股𢎺內矩分次內矩分徑隅表一矩分圜半徑徑引數表二圜半徑次矩分次引數表三倍內矩分倍次內矩分圜徑表四倍弧內矩分倍弧之大矢倍次內矩分表五倍弧之矢倍弧內矩分倍內矩分表六
-  hash: sha256:ad31891d886a8fcbb32011decd9d776aff9fdf4bec4b3ba5feb88270c9dab8f6
+  text: 股三句股弦內矩分次內矩分徑隅表一矩分圜半徑徑引數表二圜半徑次矩分次引數表三倍內矩分倍次內矩分圜徑表四倍弧內矩分倍弧之大矢倍次內矩分表五倍弧之矢倍弧內矩分倍內矩分表六
+  hash: sha256:72883d028c9a6c2f585a2694ac6db91f32d713ae952e23ae51464ef017afb706
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:f86b86364e20e01f77e9dc7cfcb955fb81a588cd320304f7fac0afad2bf89a74
+hash: sha256:e4a2ff89e30fca909268542c50e838b9fcb4df55e9688e4563e47e470813fa4d

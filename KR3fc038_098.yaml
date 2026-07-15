@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 二至之數授時歷草謂之黃道半弧背吳曰今爲黃道餘弧經緯之限界其外經緯之弧截其內是爲半弧背者四以句股御之半弧背之外內矩分平行相應得同限之句股𢎺各四古弧矢術之方直儀也
-  hash: sha256:328dca849fbdfb458478791311139d8d62f5c7679ebf38ee3d451414c8bf6af2
+  text: 二至之數授時歷草謂之黃道半弧背吳曰今為黃道餘弧經緯之限界其外經緯之弧截其內是為半弧背者四以句股御之半弧背之外內矩分平行相應得同限之句股弦各四古弧矢術之方直儀也
+  hash: sha256:75eae577b03f33b65cef2125160c3df20cc1477010391dcff9e39eb8a0d086e6
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:197c496bc9e990a795a1b9f35e528d504b30f50043340efed5dfba17872a4a4f
+hash: sha256:d275906d12d8610338c5f2f3589378aaa98f315590da5906c4bdb8a7af190d0b

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 角之銳鈍頗爲便用
-  hash: sha256:0686e7006b853f18d09d438b1845d57b0029c8962a6a0895388b0ed50ffe2cae
+  text: 角之鋭鈍頗為便用
+  hash: sha256:457e6fd3e17692b811965c34836e7d278ca924a243a1a998d51363859ebb13d3
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:0d767db8f6a2dfaf0f47f5d175fb373e64df140ba2148bd2fbc30f58dfd957c6
+hash: sha256:bfff9a224881aef61390821dec2626913ee4352ebab93f5b391e106ba1ca4294

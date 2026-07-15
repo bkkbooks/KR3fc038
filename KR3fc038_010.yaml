@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 又云句股內又成小句股則有小句小股小𢎺而大小可以互求或立或平可以互用因二至黃赤之距成大句股因各度黃赤之距成小句股
-  hash: sha256:c2bae2200eb780b196f52e175a9fe2dc5542ea939ff1c8a0c6ee464443584190
+  text: 又云句股內又成小句股則有小句小股小弦而大小可以互求或立或平可以互用因二至黃赤之距成大句股因各度黃赤之距成小句股
+  hash: sha256:9f35ff97e260f189035e0c70fbef5e97dd5d7b02e1c23e9dc8331a9642c76926
 metadata:
   title: 勾股割圓記
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc038.xml
-hash: sha256:bbb2ab5f829d435e4f03e742f61a369bd21ec2157e59822c56666562b3870ae6
+hash: sha256:303a84765efe5850f878762fed0c728a681561f6b35fa7928d098aab92a27794
